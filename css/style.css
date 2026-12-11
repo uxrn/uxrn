@@ -121,6 +121,10 @@ h1, h2, h3, h4, h5, h6 {
     color: #000 !important;
 }
 
+.home-page .navbar:not(.scrolled) .nav-link {
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
 /* Footer specific link styles */
 footer .nav-link, 
 footer a:not(.social-links a) {
@@ -238,6 +242,10 @@ footer .social-links a {
     background-color: #fff;
     border-color: #fff;
     box-shadow: none;
+}
+
+#hero .btn-outline-light {
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 /* Work Section */
