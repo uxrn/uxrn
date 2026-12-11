@@ -110,6 +110,17 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--secondary-color) !important;
 }
 
+.home-page .navbar:not(.scrolled):has(.nav-link:hover) {
+    mix-blend-mode: screen;
+    backdrop-filter: none;
+    background-color: transparent;
+}
+
+.home-page .navbar:not(.scrolled) .nav-link:hover {
+    background-color: #fff;
+    color: #000 !important;
+}
+
 /* Footer specific link styles */
 footer .nav-link, 
 footer a:not(.social-links a) {
