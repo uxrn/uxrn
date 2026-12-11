@@ -219,7 +219,10 @@ footer .social-links a {
 }
 
 #hero .btn-outline-light:hover {
-    color: transparent;
+    color: #000;
+    background-color: #fff;
+    mix-blend-mode: screen;
+    box-shadow: none;
 }
 
 /* Work Section */
